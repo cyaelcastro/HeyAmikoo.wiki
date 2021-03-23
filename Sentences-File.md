@@ -1,0 +1,87 @@
+# Sentences.ini file
+
+```
+[Saludo]
+Hola
+Saluda
+Que tal
+
+[Presentacion]
+Preséntate
+Quién eres
+Cuentales de ti
+Platica acerca de ti
+
+[Cafe]
+Prepara café
+Haz café
+Café
+Puedes preparar café
+Que tal si haces café
+
+[Chiste]
+(Cuenta | Di | Echate) (un chiste | una broma | algo gracioso)
+Chiste
+
+[Creador]
+Quién es tu creador
+Cómo fuiste creada
+Quién te (construyó | creó)
+Cómo naciste
+
+[Microprocesador]
+Sabes que es un (microprocesador | procesador)
+Que son los (microprocesadores | procesadores)
+(Cuenta | Explica) que es un (microprocesador | procesador)
+Habla de (microprocesadores | procesadores)
+Qué es un (microprocesador | procesador) 
+
+[IA]
+Sabes que es inteligencia artificial
+(Cuenta | Explica) que es [la] inteligencia artificial
+Habla de [la] inteligencia artificial
+Qué es [la] inteligencia artificial
+
+[IAUso]
+Qué (se | cosas) puede (hacer con| lograr) la inteligencia artificial
+Para qué (se (usa | utiliza) | sirve) la inteligencia artificial
+
+[GDC]
+Qué se hace ([aquí] | [en GDC])
+Que hacen los ingenieros aqui [en GDC]
+
+[TiempoLibre]
+Qué haces (en tu tiempo libre | cuando no trabajas [aqui] )
+Qué [mas] te gusta hacer
+
+[CentroDeVisitantes]
+(Que cosas podemos ver en| Que hay en | De que trata) (el tour | el centro de visitantes | el recorrido)
+
+[PianoCosmico]
+Qué es (el | un) piano cósmico
+De qué trata (el | un) piano cósmico
+Cómo es (el | un)  piano cósmico
+
+[Muon]
+Qué (es un  muón | son los muones)
+Habla (del | de los) (muón | muones)
+
+[Intel]
+Que [cosas] hace Intel
+A que se dedica Intel
+Que es Intel
+
+[Sustentabilidad]
+Que [cosas] hacemos para cuidar el [medio] ambiente
+Como (cuidamos | ayudamos) al [medio] ambiente
+
+[Despedida]
+Adios
+Nos vemos
+Hasta la vista
+Hasta luego
+
+[Order66]
+Ejecuta la orden 66
+Ejecuta la orden sesenta y seis
+```
