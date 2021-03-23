@@ -1,6 +1,6 @@
 # Sentences.ini file
 
-```
+```ini
 [Saludo]
 Hola
 Saluda
